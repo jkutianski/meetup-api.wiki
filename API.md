@@ -4,7 +4,7 @@ The Meetup API provides a simple interface for accessing the Meetup platform fro
 
 ## API Methods
 
-Following the link you found the list of API methods implemented
+Following the [Link](https://github.com/jkutianski/meetup-api/wiki/API-Methods-List) you found the list of API methods implemented
 
 ## Character Encodings
 The default character encoding for all API methods going forward is UTF-8, while older API methods use ISO-8859-1. To activate UTF-8 response encoding for all methods, applications may supply in their requests an Accept-Charset header for UTF-8.
