@@ -49,3 +49,5 @@ getRVSPs
 getOpenVenues
 getVenues
 getTopics
+
+ToDo: Create the API commands documentation
