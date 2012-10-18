@@ -48,5 +48,16 @@ User defined fields are assigned and queried just as other fields in the API. In
 
 In result items, these fields are returned only when specified in the fields parameter of the request. Specify "all_udf" to retrieve any fields associated with the entity.
 
+## Meetup API bug
+On the [API events v2](http://www.meetup.com/meetup_api/docs/2/events/) has a bug and return GMT-1 instead of GMT on the time variable. To correct this you need to add 1 hour to the meeting time variable as you can see on the example.
+
+`meetup.getEvents({'group_urlname' : config.meetup.groupname}, function(error,response) {
+  if (!error) {
+    var d = new Date(response.results[0].time + 3600000);
+    console.log(d);
+ }`
+
+As I can see at this time all the time variable has the same bug.
+
 ## [Todo](https://github.com/jkutianski/meetup-api/wiki/Todo)
 Todo items
