@@ -3,6 +3,7 @@
 The Meetup API provides a simple interface for accessing the Meetup platform from your own apps. It includes GET methods to query Meetup data, POST methods to create and alter resources, and streaming methods for realtime access to member activity.
 
 ## [API Methods](https://github.com/jkutianski/meetup-api/wiki/API-Methods-List)
+API methods description
 
 ## Character Encodings
 The default character encoding for all API methods going forward is UTF-8, while older API methods use ISO-8859-1. To activate UTF-8 response encoding for all methods, applications may supply in their requests an Accept-Charset header for UTF-8.
@@ -48,3 +49,4 @@ User defined fields are assigned and queried just as other fields in the API. In
 In result items, these fields are returned only when specified in the fields parameter of the request. Specify "all_udf" to retrieve any fields associated with the entity.
 
 ## [Todo](https://github.com/jkutianski/meetup-api/wiki/Todo)
+Todo items
