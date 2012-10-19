@@ -1,5 +1,3 @@
-![### Meetup API](http://img2.meetupstatic.com/906521611995523788/img/header/logo.png)
-
 ## Categories
 
 `MeetupOBJ.getCategories(callback);`
