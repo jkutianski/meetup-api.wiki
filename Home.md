@@ -1,4 +1,5 @@
-# Usingn the Meetup API
+![###Meetup](http://img2.meetupstatic.com/906521611995523788/img/header/logo.png)
+# Using the Meetup API
 
 The Meetup API provides a simple interface for accessing the Meetup platform from your own apps. It includes GET methods to query Meetup data, POST methods to create and alter resources, and streaming methods for realtime access to member activity.
 
