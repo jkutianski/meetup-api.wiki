@@ -3,8 +3,8 @@
 
 The Meetup API provides a simple interface for accessing the Meetup platform from your own apps. It includes GET methods to query Meetup data, POST methods to create and alter resources, and streaming methods for realtime access to member activity.
 
-## [API Key & OAuth](https://github.com/jkutianski/meetup-api/wiki/API-Methods-List)
-API methods description
+## [API Key & OAuth](https://github.com/jkutianski/meetup-api/wiki/API-Key-&-OAuth)
+
 ## [API Methods](https://github.com/jkutianski/meetup-api/wiki/API-Methods-List)
 API methods description
 
