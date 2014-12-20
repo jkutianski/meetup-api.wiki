@@ -1,6 +1,11 @@
+For API Key you just need to pass it on the initialization
+
 `var meetup = require('../lib/meetup')({
 	key: 'yourAPIkey'
 });`
+
+
+For OAuth you've to request the requestToken and then the accessToken
 
 `var meetup = require('../lib/meetup')({
 	oauth: JSON.parse(process.env.MEETUP_OAUTH)
