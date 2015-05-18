@@ -1,0 +1,11 @@
+* **[Meetup Fetcher](https://github.com/ntkog/Meetup-fetcher)**
+
+   > This is a little project that aims to help Meetup organizers know better their communities through data exploration.
+
+* **[Vegasjs Regulars](https://github.com/deshawnbw/vegasjs-meetup-api-regulars)**
+
+   > Gets a list of regulars from meetup-api
+
+* **[Meetup for Pebble] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
+
+   > (running on Meetup for Pebble backend) Keep on top of the upcoming Pebble meetup events in your area and much more! 
