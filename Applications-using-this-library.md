@@ -6,7 +6,6 @@
 
    > Gets a list of regulars from meetup-api
 
-* **[Meetup for Pebble] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
+* **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
-   > (running on backend)
    > Keep on top of the upcoming Pebble meetup events in your area and much more! 
