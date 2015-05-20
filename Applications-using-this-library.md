@@ -22,6 +22,10 @@
 
    > A Node/Heroku system for piping Meetup events into a Google Calendar
 
+* **[ViennaJS.org] (https://github.com/viennajs/viennajs.org)**
+
+   > ViennaJS.org Sails application
+
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
    > Keep on top of the upcoming Pebble meetup events in your area and much more!
