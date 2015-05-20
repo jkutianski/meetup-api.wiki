@@ -10,9 +10,9 @@
 
    > Rusian roulete for Meetup
 
-* **[Paraply] (https://github.com/pilsprog/paraply)**
+* **[Paraply2] (https://github.com/pilsprog/paraply2)**
 
-   > Event system written in Node.js for Kompiler.no
+   > Paraply is a super simple event aggregator which can fetch events from Facebook, Meetup and Eventbrite and save/display events in a standardised format
 
 * **[Ember Weekly Meetup Generator] (https://github.com/ember-weekly/ew-meetup-generator)**
 
