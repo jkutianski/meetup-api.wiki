@@ -10,9 +10,9 @@
 
    > Rusian roulete for Meetup
 
-* **[Meetup Roulette] (https://github.com/calebthebrewer/meetup-roulette)**
+* **[Paraply] (https://github.com/pilsprog/paraply)**
 
-   > Rusian roulete for Meetup
+   > Event system written in Node.js for Kompiler.no
 
 * **[Ember Weekly Meetup Generator] (https://github.com/ember-weekly/ew-meetup-generator)**
 
