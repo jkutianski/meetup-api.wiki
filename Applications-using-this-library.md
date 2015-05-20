@@ -34,6 +34,10 @@
 
    > A simple Node.js application for picking a random RSVP'd member from a Meetup.
 
+* **[CascadeSD.com] (https://github.com/datacommunitydc/meetup-dice)**
+
+   > This package utilizes node as a 'two-legged api', to make callbacks to the Meetup.com api to retrieve events.
+
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
    > Keep on top of the upcoming Pebble meetup events in your area and much more!
