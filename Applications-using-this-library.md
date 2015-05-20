@@ -34,7 +34,7 @@
 
    > A simple Node.js application for picking a random RSVP'd member from a Meetup.
 
-* **[CascadeSD.com] (https://github.com/datacommunitydc/meetup-dice)**
+* **[CascadeSD.com] (https://github.com/CascadeSD/www)**
 
    > This package utilizes node as a 'two-legged api', to make callbacks to the Meetup.com api to retrieve events.
 
