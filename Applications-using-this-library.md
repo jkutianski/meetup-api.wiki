@@ -10,9 +10,13 @@
 
    > Rusian roulete for Meetup
 
-* **[Meetup Attendance] (https://github.com/pyronicide/meetup-attendance)**
+* **[Meetup Roulette] (https://github.com/calebthebrewer/meetup-roulette)**
 
-   > Register attendance for an Meetup event
+   > Rusian roulete for Meetup
+
+* **[Ember Weekly Meetup Generator] (https://github.com/ember-weekly/ew-meetup-generator)**
+
+   > Meetup event CLI generator
 
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
