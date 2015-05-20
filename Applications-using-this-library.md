@@ -6,7 +6,11 @@
 
    > Gets a list of regulars from meetup-api
 
-* **[Meetup-Attendance] (https://github.com/pyronicide/meetup-attendance)**
+* **[Meetup Roulette] (https://github.com/calebthebrewer/meetup-roulette)**
+
+   > Rusian roulete for Meetup
+
+* **[Meetup Attendance] (https://github.com/pyronicide/meetup-attendance)**
 
    > Register attendance for an Meetup event
 
