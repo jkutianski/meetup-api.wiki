@@ -30,6 +30,10 @@
 
    > A graph-based reporting platform to track and measure meetup.com groups growth over time. Identify community trends and see what people are meeting about in the world.
 
+* **[Meetup Dice] (https://github.com/datacommunitydc/meetup-dice)**
+
+   > A simple Node.js application for picking a random RSVP'd member from a Meetup.
+
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
    > Keep on top of the upcoming Pebble meetup events in your area and much more!
