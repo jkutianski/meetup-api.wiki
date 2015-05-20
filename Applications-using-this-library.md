@@ -26,6 +26,10 @@
 
    > ViennaJS.org Sails application
 
+* **[Neo4j meetups reporting sample] (https://github.com/neo4j-contrib/neo4j-meetups-reporting)**
+
+   > A graph-based reporting platform to track and measure meetup.com groups growth over time. Identify community trends and see what people are meeting about in the world.
+
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
    > Keep on top of the upcoming Pebble meetup events in your area and much more!
