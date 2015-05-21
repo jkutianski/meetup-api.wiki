@@ -2,6 +2,10 @@
 
    > This is a little project that aims to help Meetup organizers know better their communities through data exploration.
 
+* **[Meetup Attendance]https://github.com/pyronicide/meetup-attendance)**
+
+   > Register attendance for an event.
+
 * **[Vegasjs Regulars](https://github.com/deshawnbw/vegasjs-meetup-api-regulars)**
 
    > Gets a list of regulars from meetup-api
