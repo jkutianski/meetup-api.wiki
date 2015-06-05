@@ -16,9 +16,11 @@ Many of the query methods in the API require a member_id field for filtering. So
 
 The following is an example of querying the getEvents method for your upcoming Meetup events.
 
-`meetup.getEvents({'member_id' : 'self'}, function(err,events) {
+```
+meetup.getEvents({'member_id' : 'self'}, function(err,events) {
   console.log(events);
-});`
+});
+```
 
 ## Errors
 When everything goes well, we'll send a 200 response code along with your data. If there was a problem, you will receive a response with error details formatted in either XML or JSON, depending on which format was requested. Except for JSON callbacks as noted below, error responses will have one of the following HTTP status codes:
@@ -53,15 +55,19 @@ User defined fields are assigned and queried just as other fields in the API. In
 In result items, these fields are returned only when specified in the fields parameter of the request. Specify "all_udf" to retrieve any fields associated with the entity.
 
 ## Meetup API bug
-On the [API events v2](http://www.meetup.com/meetup_api/docs/2/events/) has a bug and return GMT-1 instead of GMT on the time variable. To correct this you need to add 1 hour to the meeting time variable as you can see on the example.
+<del>On the [API events v2](http://www.meetup.com/meetup_api/docs/2/events/) has a bug and return GMT-1 instead of GMT on the time variable. To correct this you need to add 1 hour to the meeting time variable as you can see on the example.</del>
+This problem is solved!
+<del>
 
-`meetup.getEvents({'group_urlname' : config.meetup.groupname}, function(error,response) {
+```
+meetup.getEvents({'group_urlname' : config.meetup.groupname}, function(error,response) {
   if (!error) {
-    var d = new Date(response.results[0].time + 3600000);
+    var d = new Date(response.results[0].time + 3600000);</del>
     console.log(d);
- }`
+ }
+```
 
-As I can see at this time all the time variable has the same bug.
+<del>As I can see at this time all the time variable has the same bug.</del>
 
 ## [Todo](https://github.com/jkutianski/meetup-api/wiki/Todo)
 Todo items
