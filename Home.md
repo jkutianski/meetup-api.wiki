@@ -50,7 +50,7 @@ Meetup was discontinued Meetup Everywhere on December 1, 2014.
 ## Time variables
 The time is based on milliseconds since standard epoch of 1/1/1970.
 
-### User Defined Fields
+## User Defined Fields
 To make it easy to develop Meetup Everywhere applications that have little or no local storage, the API supports user defined fields for Containers, Communities, Events, RSVPs and Comments. These field names begin with "udf_" followed by a name you choose, and may be assigned any string value.
 
 User defined fields are assigned and queried just as other fields in the API. Include a parameter beginning with "udf_" in a create or edit POST method to assign it as a field. Field names may be up to 35 characters including the "udf_" prefix. For query methods, specify a UDF parameter with a value to limit the results to those that contain that field with a matching value. The match is case-insensitive and no wildcards are supported.
