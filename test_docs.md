@@ -1,8 +1,8 @@
 ## RSVP Get
 Retrieve a single RSVP
-```Javascript
-meetup.getRSVP(parameters, callback);
-```
+
+######meetup.getRSVP(parameters, callback);
+
 <b>Request Parameters</b>
 <p><i>(Only authorization parameters are needed.)</i></p>
 > <pre><p><b>fields:</b> Request that additional fields (separated by commas) be included in the output</p></pre>
