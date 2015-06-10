@@ -16,7 +16,7 @@ Many of the query methods in the API require a member_id field for filtering. So
 
 The following is an example of querying the getEvents method for your upcoming Meetup events.
 
-```
+```javascript
 meetup.getEvents({'member_id' : 'self'}, function(err,events) {
   console.log(events);
 });
@@ -62,7 +62,7 @@ In result items, these fields are returned only when specified in the fields par
 This problem is solved!
 <del>
 
-```
+```javascript
 meetup.getEvents({'group_urlname' : config.meetup.groupname}, function(error,response) {
   if (!error) {
     var d = new Date(response.results[0].time + 3600000);</del>
