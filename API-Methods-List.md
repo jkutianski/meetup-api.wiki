@@ -1,5 +1,6 @@
 _This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
+
 ## RSVP Get
 Retrieve a single RSVP
 ```Javascript
@@ -76,8 +77,6 @@ meetup.getRSVP(parameters, function(err, resp) {
 >> <p><b>who:</b> What the group calls its members</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Categories
 Returns a list of Meetup group categories
 ```Javascript
@@ -101,8 +100,6 @@ meetup.getCategories(parameters, function(err, resp) {
 > <p><b>name:</b> Display name of the category</p>
 > <p><b>id:</b> Numeric identifier of the category</p>
 > <p><b>shortname:</b> String identifier of the category</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Discussion Posts
 Listing Group discussion posts
@@ -139,8 +136,6 @@ meetup.getDiscussion(parameters, function(err, resp) {
 > <p><b>body:</b> content of the post</p>
 > <p><b>updated:</b> Time post was updated in milliseconds since the epoch</p>
 > <p><b>in_reply_to:</b> ID of the post this was in reply to</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Discussions
 Listings of Group discussions
@@ -182,8 +177,6 @@ meetup.getDiscussions(parameters, function(err, resp) {
 >> <p><b>id:</b> Numeric ID of this discussion's board</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Discussion Boards
 Listings of Group discussion boards
 ```Javascript
@@ -214,8 +207,6 @@ meetup.getBoards(parameters, function(err, resp) {
 >> <p><b>id:</b> Numeric ID of group</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## ActivityFeed
 API method for retrieving the activity feed for a member's groups
 ```Javascript
@@ -242,8 +233,6 @@ meetup.getActivity(parameters, function(err, resp) {
 > <p><b>photo_url:</b> Link to the profile photo of the member represented (except in the case of photo actions, where the photo URL is used instead).</p>
 > <p><b>title:</b> A short description of the action that occurred.</p>
 > <p><b>member_name:</b> Member who performed the action.</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Cities
 Returns Meetup cities. This method supports search by latitude/longitude/radius, by country/state, by query term/zip, or a combination of all of these. Location-only searches by lat and lon return all cities within a radius of the provided coordinates. Searches with a query return up to 10 cities matching the term, and can be sorted by size or distance to a given coordinate. 'smart' ordering can be used to return the match(es) with the highest member_count, unless a smaller size match exists nearby the given coordinates. Query searches are supported for country but not country and state
@@ -282,8 +271,6 @@ meetup.getCities(parameters, function(err, resp) {
 > <p><b>member_count:</b> The number of Meetup members in the city</p>
 > <p><b>name_string:</b> The full name of the city, as returned by query search, if applicable</p>
 > <p><b>lat:</b> The latitude of the city</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Message Create
 This method allows messaging-authorized requests to send messages between members
@@ -336,8 +323,6 @@ blocked: this member blocked you
 spam: message was flagged as spam
 
 transport: error sending message</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Dashboard
 A dashboard of aggregated Meetup information for the authorized member
@@ -517,8 +502,6 @@ meetup.dashboard(parameters, function(err, resp) {
 >> <p><b>status:</b> "cancelled", "upcoming", "past", "proposed", "suggested" or "draft"</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Chunked HTTP RSVP Stream
 
 Live HTTP stream of RSVPs within public Meetup groups. This method uses [chunked 
@@ -551,8 +534,6 @@ This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling). These are served one per HTTP chunk and terminated
 by newlines.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Watchlist remove
 Remove yourself from an event watch list
 ```Javascript
@@ -572,8 +553,6 @@ meetup.deleteEventsWatchlist(parameters, function(err, resp) {
 
 <i>A successful watchlist removal will result in the json message {"status":"not_watching"}. You may optionally send a fields parameter with the value of "self" to fetch rsvp_actions for the authenticated member</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Watchlist add
 Add yourself to an event watch list to get notified when a spot becomes available
 ```Javascript
@@ -592,8 +571,6 @@ meetup.postEventsWatchlist(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>A successful add will result in the json message {"status":"watching"}</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Comments
 This method returns messages that appear under "Talk about this Meetup". To post messages, see the corresponding write method.
@@ -646,8 +623,6 @@ meetup.getEventComments(parameters, function(err, resp) {
 >
 > <p><b>notifications:</b> optional fields parameter to append the authorized member's current notification preference for the given comment</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Comment
 This method posts messages that appear under "Talk about this Meetup".
 ```Javascript
@@ -668,8 +643,6 @@ meetup.postEventComment(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method responds with a "201 Created" status and a JSON or XML body consisting of the posted comment in the same fields as the response items of the [Event Comment Get](http://www.meetup.com/meetup_api/docs/2/event_comment/#get) method.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Comment Get
 Retrieve a single event comment or reply
@@ -715,8 +688,6 @@ meetup.getEventComment(parameters, function(err, resp) {
 >
 > <p><b>notifications:</b> optional fields parameter to append the authorized member's current notification preference for the given comment</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Comment Delete
 Delete a single event comment or reply
 ```Javascript
@@ -735,8 +706,6 @@ meetup.deleteEventComment(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Comment Flag
 This method creates a spam report for comment content
@@ -757,8 +726,6 @@ meetup.postEventCommentFlag(parameters, function(err, resp) {
 
 <i>If successful, this method returns a 202 Accepted response.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Comment Unsubscribe
 Unsubscribe to notifications for updates to a given comment thread
 ```Javascript
@@ -776,8 +743,6 @@ meetup.deleteEventCommentSubscribe(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Comment Subscribe
 Subscribe to notifications on updates to a given comment thread
@@ -797,8 +762,6 @@ meetup.postEventCommentSubscribe(parameters, function(err, resp) {
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Comment Like
 Like a given Event comment
 ```Javascript
@@ -817,8 +780,6 @@ meetup.postEventCommentLike(parameters, function(err, resp) {
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Comment Unlike
 Unlike a given Event comment
 ```Javascript
@@ -836,8 +797,6 @@ meetup.deleteEventCommentLike(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Comment Likes
 Api for listing likes of a given event comment
@@ -868,8 +827,6 @@ meetup.getEventCommentLikes(parameters, function(err, resp) {
 >
 > <p><b>event_comment_id:</b> ID of the comment liked</p>
 > <p><b>created:</b> UTC creation time of the event, in milliseconds since the epoch</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## OpenEvents
 Searches for recent and upcoming public events hosted by Meetup groups. Its search window  is the past one month through the next three months, and is subject to change. Open Events is optimized to search for current events by location, category, topic, or text, and only lists Meetups that have **3 or more RSVPs**. The number or results returned with each request is not guaranteed to be the same as the page size due to secondary filtering. If you're looking for a particular event or events within a particular group, use the standard [Events](http://www.meetup.com/meetup_api/docs/2/events/) method.
@@ -1012,8 +969,6 @@ Some groups, while remaining private, still wish to show some information about 
 > <p><b>trending_rank:</b> Indicates the trending rank within the current result set. The best rank is zero, increasing rank values are less "trending". This value is only returned if requested in the fields parameter</p>
 > <p><b>status:</b> "cancelled", "upcoming", "past", "proposed", "suggested" or "draft"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Attendance Taking
 Takes Member attendance for an Event. Limited for use by administrative members.
 ```Javascript
@@ -1036,8 +991,6 @@ meetup.takeEventAttendance(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method will return a 200 response with a JSON-encoded success message, otherwise failures will result a 400 response</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Ratings
 API method for accessing Meetup comments
@@ -1067,8 +1020,6 @@ meetup.getEventRatings(parameters, function(err, resp) {
 > <p><b>time:</b> The date/time that the review was created</p>
 > <p><b>member_name:</b> name of member leaving th review</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Rating
 This method allows members to posts rating for an event after it's occurred. Only permitted for members who rsvp'd "yes" or "maybe" to the event
 ```Javascript
@@ -1091,8 +1042,6 @@ meetup.postEventRating(parameters, function(err, resp) {
 > <p><b>time:</b> The time that the event was created</p>
 > <p><b>group_id:</b> The ID of the group</p>
 > <p><b>rating_count:</b> The number of reviews posted for the event</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Attendance
 Lists attendance records for Meetup events. Limited for use by administrative members.
@@ -1123,8 +1072,6 @@ meetup.getEventAttendance(parameters, function(err, resp) {
 >> <p><b>response:</b> Member's original RSVP response. May be one of: maybe, waitlist, yes, no, havent</p>
 >
 > <p><b>status:</b> The member's attendance status. May be one of: noshow, absent, attended</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Concierge
 Recommends upcoming meetups for the authorized member in a given location and in thier groups
@@ -1265,8 +1212,6 @@ Pagination works a little differently in this method than in others. Rather than
 > <p><b>trending_rank:</b> Indicates the trending rank within the current result set. The best rank is zero, increasing rank values are less "trending". This value is only returned if requested in the fields parameter</p>
 > <p><b>status:</b> "cancelled", "upcoming", "past", "proposed", "suggested" or "draft"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Events
 Access Meetup events using a group, member, or event id. Events in private groups are available only to authenticated members of those groups. To search events by topic or location, see [Open Events](http://www.meetup.com/meetup_api/docs/2/open_events).
 ```Javascript
@@ -1398,8 +1343,6 @@ meetup.getEvents(parameters, function(err, resp) {
 > <p><b>trending_rank:</b> Indicates the trending rank within the current result set. The best rank is zero, increasing rank values are less "trending". This value is only returned if requested in the fields parameter</p>
 > <p><b>status:</b> "cancelled", "upcoming", "past", "proposed", "suggested" or "draft"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Create
 
 ```Javascript
@@ -1441,8 +1384,6 @@ Organizers of the hosting group may optionally save this event as a draft by set
 <b>Response</b>
 
 <i>If successful, this method returns an HTTP 201 Created response with a Location header containing the Event Get method for this event. 401 Unauthorized is returned if the currently authenticated member can not create meetups in the specified group. A 400 error response with a code field set to "spam_error" may be returned if any of the provided event content appears to contain spam. The content body is the same as that returned by [Event Get](#get).</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Edit
 Update an existing Meetup
@@ -1493,8 +1434,6 @@ Organizers may publish a draft event by posting with the "publish_status" reques
 <b>Response</b>
 
 <i>If successful, this method returns an HTTP 200 OK response. 401 Unauthorized is returned if the currently authenticated member can not edit the specified Meetup. A 400 error response with a code field set to "spam_error" may be returned if any of the provided event content appears to contain spam. The content body is the same as that returned by [Event Get](#get).</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Get
 Retrieve a single meetup
@@ -1616,8 +1555,6 @@ meetup.getEvent(parameters, function(err, resp) {
 > <p><b>trending_rank:</b> Indicates the trending rank within the current result set. The best rank is zero, increasing rank values are less "trending". This value is only returned if requested in the fields parameter</p>
 > <p><b>status:</b> "cancelled", "upcoming", "past", "proposed", "suggested" or "draft"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Event Delete
 Deletes a specified meetup
 ```Javascript
@@ -1635,8 +1572,6 @@ meetup.deleteEvent(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns an HTTP 200 response if delete was successful, 401 if unauthorized.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Groups
 Fetch information about Meetup Groups.
@@ -1788,8 +1723,6 @@ meetup.getGroups(parameters, function(err, resp) {
 >
 > <p><b>who:</b> what the group calls its members</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Profile Delete (Leave Group)
 Deletes a member's group profile
 ```Javascript
@@ -1809,8 +1742,6 @@ meetup.deleteProfile(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method responds with 200 OK, otherwise a 400 Bad request is returned or 401 if the profile being deleted does not belong to the authorized member. This method requires HTTP DELETE.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Profile Create (Group Join)
 This method allows an authenticated member to join a group by creating a profile
@@ -1862,8 +1793,6 @@ meetup.postProfile(parameters, function(err, resp) {
 
 The details property of this object will contain additional information. The content body of a successful request is the same of that returned by the [Profile Get](http://www.meetup.com/meetup_api/docs/2/profile/#getresponse) query method.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Group Photo Upload
 Uploads a new Meetup Group photo. To change other Group settings use the [Group Edit](http://www.meetup.com/meetup_api/docs/:urlname/#edit) endpoint
 ```Javascript
@@ -1889,8 +1818,6 @@ meetup.postGroupPhoto(parameters, function(err, resp) {
 > <p><b>title:</b> Request Completed</p>
 > <p><b>group_photo_id:</b> Unique identifier of this photo </p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Member Photo Upload
 Uploads a photo to be associated with a Member
 ```Javascript
@@ -1915,8 +1842,6 @@ meetup.postMemberPhoto(parameters, function(err, resp) {
 > <p><b>photo_url:</b> Link to the uploaded member photo (same as in the Location header).</p>
 > <p><b>title:</b> Request Completed</p>
 > <p><b>member_photo_id:</b> Unique identifier of this photo </p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Event Photo Upload
 Uploads a photo for a given event
@@ -1950,8 +1875,6 @@ meetup.postPhoto(parameters, function(err, resp) {
 > <p><b>photo_url:</b> Link to the uploaded event photo (same as in the Location header).</p>
 > <p><b>title:</b> Request Completed</p>
 > <p><b>updated:</b> Last updated time in milliseconds since the epoch</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Profiles
 This method returns member *profiles* associated with a particular group. Meetup members have separate profiles for each group they join.
@@ -2032,8 +1955,6 @@ meetup.getProfiles(parameters, function(err, resp) {
 >> <p><b>who:</b> What the group calls its members</p>
 >
 > <p><b>status:</b> Value may be one of pending, active, blocked, pending_payment</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Member Edit
 Edit the authorized member's attributes
@@ -2125,8 +2046,6 @@ meetup.editMember(parameters, function(err, resp) {
 > <p><b>country, city, state:</b> Country, City, (and for the US, State) the member has provided</p>
 > <p><b>messaging_pref:</b> Returned when the "fields" parameter is set to "messaging_pref". This specifies the members preference for being contacted from members on the site. Possible values are "orgs_only", "groups_only", "all_members"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Member Get
 Retrieve a single member
 ```Javascript
@@ -2195,8 +2114,6 @@ meetup.getMember(parameters, function(err, resp) {
 > <p><b>country, city, state:</b> Country, City, (and for the US, State) the member has provided</p>
 > <p><b>messaging_pref:</b> Returned when the "fields" parameter is set to "messaging_pref". This specifies the members preference for being contacted from members on the site. Possible values are "orgs_only", "groups_only", "all_members"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Profile Edit
 Update a member's group profile
 ```Javascript
@@ -2224,8 +2141,6 @@ meetup.editProfile(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method responds with 200 OK. 401 Unauthorized is returned if the currently authenticated member can not edit the specified profile. The content body is the same as  that returned by the [Profile Get](http://www.meetup.com/meetup_api/docs/2/profile/#getresponse) query method. 400 responses may also contain the error codes listed in the [Profile Create](http://www.meetup.com/meetup_api/docs/2/profile/#createresponse) method with the addition of `invalid_role` which is returned when the role adjustment was failed to be applied.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Profile Get
 Retrieves a single group profile
@@ -2295,8 +2210,6 @@ meetup.getProfile(parameters, function(err, resp) {
 >
 > <p><b>status:</b> Value may be one of pending, active, blocked, pending_payment</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## oEmbed
 oEmbed implementation
 ```Javascript
@@ -2329,8 +2242,6 @@ Returns the `rich` type of oEmbed resources defined in [section 2](http://www.oe
 Sending the `X-Meta-Photo-Host` header set to `secure` or making the omebed request over https will result in https photo links in the embedded content.
 </i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Member Photo Delete
 Delete the specified member photo
 ```Javascript
@@ -2348,8 +2259,6 @@ meetup.deleteMemberPhoto(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns a HTTP 200 response if the delete was successful, 401 if unauthorized</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Similar groups
 Renders a list of similar groups
@@ -2466,8 +2375,6 @@ meetup.getSimilarGroups(parameters, function(err, resp) {
 >
 > <p><b>who:</b> What the group calls its members</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Photo Delete
 Delete specified event photo
 ```Javascript
@@ -2485,8 +2392,6 @@ meetup.deletePhoto(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>Returns a HTTP 200 response if the delete was successful, 401 if unauthorized.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Read Notifications
 Marks groups of [notifications](http://www.meetup.com/meetup_api/docs/notifications/) as read.
@@ -2539,8 +2444,6 @@ For `event_announce` and `spot_open` notifications this may be 'instant_rsvp', m
 > <p><b>id:</b> A unique identifier for a notification</p>
 > <p><b>updated:</b> The last time the notification was modified, indicated as the time in milliseconds since the epoch</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Notifications
 Returns all recent Meetup notifications for the authorized member. To mark notifications read use [/notifications/read](http://www.meetup.com/meetup_api/docs/notifications/read/) endpoint. To get the authenticated Member's current unread count, request it in an [HTTP header](http://www.meetup.com/meetup_api/docs/#meta-headers).
 ```Javascript
@@ -2591,8 +2494,6 @@ For `event_announce` and `spot_open` notifications this may be 'instant_rsvp', m
 > <p><b>text:</b> Notification content as text</p>
 > <p><b>id:</b> A unique identifier for a notification</p>
 > <p><b>updated:</b> The last time the notification was modified, indicated as the time in milliseconds since the epoch</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Group Topics Remove
 Disassociates topics with a given Meetup Group. Limited to organizers of the group. OAuth authenticated requests require an additional [group_edit](http://www.meetup.com/meetup_api/auth/#oauth2-scopes) permission.
@@ -2710,8 +2611,6 @@ meetup.deleteTopics(parameters, function(err, resp) {
 >
 > <p><b>who:</b> What the group calls its members</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Group Topics Add
 Associates topics with a given Meetup Group. Limited to organizers of the group. OAuth authenticated requests require an additional [group_edit](http://www.meetup.com/meetup_api/auth/#oauth2-scopes) permission.
 ```Javascript
@@ -2827,8 +2726,6 @@ meetup.postTopics(parameters, function(err, resp) {
 >> <p><b>shortname:</b> String identifier of the category</p>
 >
 > <p><b>who:</b> What the group calls its members</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Group Edit
 Allows organizers to edit their Meetup group information. To change group topics, see the [add](http://www.meetup.com/meetup_api/docs/:urlname/topics/#add) and [remove](http://www.meetup.com/meetup_api/docs/:urlname/topics/#remove) topics endpoints. To change group photo use the [Group photo upload](http://www.meetup.com/meetup_api/docs/2/group_photo/#create) endpoint. OAuth authenticated requests require an additional [group_edit](http://www.meetup.com/meetup_api/auth/#oauth2-scopes) permission.
@@ -2965,8 +2862,6 @@ meetup.editGroup(parameters, function(err, resp) {
 >
 > <p><b>who:</b> What the group calls its members</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Get Group
 Fetches a Meetup Group by urlname
 ```Javascript
@@ -3083,8 +2978,6 @@ meetup.getGroup(parameters, function(err, resp) {
 >
 > <p><b>who:</b> What the group calls its members</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## API Status
 Returns the current API service status
 ```Javascript
@@ -3103,8 +2996,6 @@ meetup.getStatus(function(err, resp) {
 <i>Returns a JSON-encoded object reprsenting the current API service status</i>
 > <p><b>message:</b> A human displayable message</p>
 > <p><b>status:</b> May be one of 'ok', 'notice', or 'unavailable'</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Comments
 API method for accessing meetup group comments
@@ -3135,8 +3026,6 @@ meetup.getComments(parameters, function(err, resp) {
 > <p><b>comment:</b> Text of the comment that was posted</p>
 > <p><b>photo_url:</b> Link to the profile photo of the member</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Photo Album2
 This method creates photo albums within a Meetup group
 ```Javascript
@@ -3155,8 +3044,6 @@ meetup.postPhotoAlbum(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method responds with a "201 Created" status and a json or XML body consisting of the album data in the same fields as the response items of the Photo Albums method.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Membership Decline
 Declines one or more requests for group membership
@@ -3180,8 +3067,6 @@ meetup.membershipDecline(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>A successful request will result in a simple JSON-encoded message with an HTTP 200 response</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Photos
 This method returns photos by member, group, album, event, photo ID, or tagged member.
@@ -3243,8 +3128,6 @@ meetup.getStreamPhotos(parameters, function(err, resp) {
 > <p><b>photo_link:</b> URL for a standard size of the photo</p>
 > <p><b>updated:</b> Last updated time in milliseconds since the epoch</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Membership Approval
 Approves one or more requests for group membership
 ```Javascript
@@ -3265,8 +3148,6 @@ meetup.membershipApproval(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>A successful request will result in a simple JSON-encoded message with an HTTP 200 response.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Photo Albums
 This method returns photo albums associated with Meetup groups. To create albums, see the corresponding write method.
@@ -3306,8 +3187,6 @@ meetup.getPhotoAlbums(parameters, function(err, resp) {
 >
 > <p><b>updated:</b> Last updated time in milliseconds since the epoch</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Photo Comment
 This method posts comments that appear below photos
 ```Javascript
@@ -3326,8 +3205,6 @@ meetup.postPhotoComment(parameters, function(err, resp) {
 <b>Response</b>
 
 <i>If successful, this method responds with a "201 Created" status and a JSON or XML body consisting of the posted comment in the same fields as the response items of the Photo Comments method.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Photo Comments
 This method returns comments on meetup photos. To post messages, see the corresponding write method
@@ -3368,8 +3245,6 @@ meetup.getPhotoComments(parameters, function(err, resp) {
 >> <p><b>member_city:</b> Optional field</p>
 >
 > <p><b>comment:</b> Text of the comment that was posted</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Members
 API method for accessing members of Meetup Groups
@@ -3448,8 +3323,6 @@ meetup.getMembers(parameters, function(err, resp) {
 > <p><b>country, city, state:</b> Country, City, (and for the US, State) the member has provided</p>
 > <p><b>messaging_pref:</b> Returned when the "fields" parameter is set to "messaging_pref". This specifies the members preference for being contacted from members on the site. Possible values are "orgs_only", "groups_only", "all_members"</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Chunked HTTP Photo Stream
 
 This method serves photo notifications using
@@ -3479,8 +3352,6 @@ meetup.getStreamPhotos(parameters, function(err, resp) {
 This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling). These are served one per HTTP chunk and terminated
 by newlines.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## RSVPs
 Query for Event RSVPs by event
@@ -3564,8 +3435,6 @@ meetup.getRSVPs(parameters, function(err, resp) {
 >> <p><b>group_lat:</b> Approximate group latitude</p>
 >> <p><b>who:</b> What the group calls its members</p>
 >
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## RSVP Create/Update
 Creates or updates an existing RSVP
@@ -3695,8 +3564,6 @@ If a validation of Event and RSVP state occurs you may wish to inspect the respo
 >> <p><b>who:</b> What the group calls its members</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## WebSocket Photo Stream
 
 For browsers that support it, [WebSockets](http://dev.w3.org/html5/websockets/) is a more
@@ -3730,8 +3597,6 @@ meetup.getStreamPhotos(parameters)
 
 <i>This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling), one per WebSocket frame.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Topic Categories
 Returns a list of Meetup topic categories
@@ -3778,8 +3643,6 @@ meetup.getTopicCategories(parameters, function(err, resp) {
 >
 > <p><b>category_ids:</b> list of category ids associated with this topic category</p>
 > <p><b>shortname:</b> String identifier of the category</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Long-Polling RSVP Stream
 
@@ -3845,8 +3708,6 @@ with exactly one object.</i>
 >> <p><b>group_lat:</b> Latitude of group's approximate location</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Chunked HTTP Event Comments Stream
 
 Live HTTP stream of Event Comments  within public meetup groups. This method uses [chunked
@@ -3879,8 +3740,6 @@ meetup.getEventComments(parameters, function(err, resp) {
 This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling). These are served one per HTTP chunk and terminated
 by newlines.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## WebSockets Event Comments Stream
 
@@ -3916,8 +3775,6 @@ meetup.getStreamEventComments(parameters)
 
 <i>This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling), one per WebSocket frame.</i>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Long-Polling Event Comments Stream
 
@@ -3973,8 +3830,6 @@ with exactly one object.</i>
 >> <p><b>group_lat:</b> Latitude of group's approximate location</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Chunked HTTP Open Venues Stream
 
 Live HTTP stream of the creation and modification of public Meetup venues using
@@ -4018,8 +3873,6 @@ meetup.getOpenVenues(parameters, function(err, resp) {
 > <p><b>id:</b> ID of the venue</p>
 > <p><b>lat:</b> If available, the venue's latitude</p>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Topics
 API method for accessing meetup topics
 ```Javascript
@@ -4051,8 +3904,6 @@ meetup.getTopics(parameters, function(err, resp) {
 > <p><b>name:</b> The name of the topic</p>
 > <p><b>description:</b> A description of the topic</p>
 > <p><b>id:</b> The ID of the topic</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## WebSockets RSVP Stream
 
@@ -4089,8 +3940,6 @@ meetup.getStreamRSVPs(parameters)
 <i>This stream includes the same JSON notification objects as its long-polling
 [counterpart](#polling), one per WebSocket frame.</i>
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Recommend Group Topics
 Recommends suggestions for group topics based on a text search or other topics
 ```Javascript
@@ -4117,8 +3966,6 @@ meetup.getRecommendedGroupTopics(parameters, function(err, resp) {
 > <p><b>id:</b> Numeric topic id</p>
 > <p><b>member_count:</b> The number of members interested in this topic</p>
 > <p><b>lang:</b> Language topic originates from</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Long-Polling Photo Stream
 
@@ -4167,8 +4014,6 @@ with exactly one object.</i>
 > <p><b>photo_link:</b> URL for the standard sized photo</p>
 > <p><b>mtime:</b> Last updated time in milliseconds since the epoch</p>
 > <p><b>thumb_link:</b> URL for the thumbail sized photo</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## OpenEvents Stream
 
@@ -4258,8 +4103,6 @@ that fall within the next 20 days will be pushed to clients.
 >> <p><b>group_lat:</b> group latitude, approximate</p>
 >
 
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
-
 ## Recommended Venues
 Returns venues Meetup finds relevant to you based on location and category. This method does not yet support sorting or pagination.
 ```Javascript
@@ -4299,8 +4142,6 @@ meetup.getRecommendedVenues(parameters, function(err, resp) {
 > <p><b>state:</b> If available and the venue's country id within the US or Canada, the venue's state</p>
 > <p><b>id:</b> ID, of the venue</p>
 > <p><b>lat:</b> If available, the venue's latitude</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## OpenVenues
 Searches for public venues within a given geo space. To search for specific venues that your group has used, use the [Venues](http://www.meetup.com/meetup_api/docs/2/venues) method
@@ -4348,8 +4189,6 @@ meetup.getOpenVenues(parameters, function(err, resp) {
 > <p><b>id:</b> ID of the venue</p>
 > <p><b>fax:</b> fax number of venue</p>
 > <p><b>email:</b> email address of venue</p>
-
-_This documentation was **created automatically** from [http://api.meetup.com/docs](http://api.meetup.com/docs)_
 
 ## Venues
 Search for Meetup venues by one of your groups, events, or venue identifiers. For a full text search on public venues use [OpenVenues](http://www.meetup.com/meetup_api/docs/2/open_venues).
