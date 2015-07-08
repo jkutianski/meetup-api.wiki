@@ -45,3 +45,7 @@
 * **[Meetup for Pebble (running on backend)] (https://apps.getpebble.com/applications/5539d8fdbf1a59d7ac000053)**
 
    > Keep on top of the upcoming Pebble meetup events in your area and much more!
+
+* **[Meetup Event API proxy] (https://github.com/pjnovas/meetup-event-proxy)**
+
+   > A Meetup Event API proxy to use on your client for "realtime" event info, like current assistants count
