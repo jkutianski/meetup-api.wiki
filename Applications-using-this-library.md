@@ -49,3 +49,7 @@
 * **[Meetup Event API proxy] (https://github.com/pjnovas/meetup-event-proxy)**
 
    > A Meetup Event API proxy to use on your client for "realtime" event info, like current assistants count
+
+* **[Celeri an Coffe script based app to get members of Meetup group] (https://github.com/ziteboard/meetup.com)**
+
+   > A CLI app that returns the amount of members of a Meetup
