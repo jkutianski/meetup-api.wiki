@@ -53,3 +53,7 @@
 * **[Celeri & Coffe script based app to get members of Meetup group] (https://github.com/ziteboard/meetup.com)**
 
    > A CLI app that returns the amount of members of a Meetup
+
+* **[CLI app to find Meetup events] (https://github.com/alyssaq/meetup_events)**
+
+   > A CLI app that find Meetup events in your country
