@@ -57,3 +57,7 @@
 * **[CLI app to find Meetup events] (https://github.com/alyssaq/meetup_events)**
 
    > A CLI app that find Meetup events in your country
+
+* **[Meethub] (https://github.com/unRob/meethub)**
+
+   > A bridge from github webhooks to meetup events
