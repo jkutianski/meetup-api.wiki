@@ -61,3 +61,7 @@
 * **[Meethub] (https://github.com/unRob/meethub)**
 
    > A bridge from github webhooks to meetup events
+
+* **[Gitevents-Meetup] (https://github.com/gitevents/gitevents-meetup)**
+
+   > A Meetup plugin for GitEvents
