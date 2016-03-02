@@ -65,3 +65,7 @@
 * **[Gitevents-Meetup] (https://github.com/gitevents/gitevents-meetup)**
 
    > A Meetup plugin for GitEvents
+
+* **[Meetup-Proxy-AWS-Lambda] (https://github.com/open-austin/meetup-proxy-aws-lambda)**
+
+   > A proxy for the Meetup.com API that lives in AWS Lambda & API Gateway
