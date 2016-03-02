@@ -69,3 +69,7 @@
 * **[Meetup-Proxy-AWS-Lambda] (https://github.com/open-austin/meetup-proxy-aws-lambda)**
 
    > A proxy for the Meetup.com API that lives in AWS Lambda & API Gateway
+
+* **[Boston JS Site] (https://github.com/bostonjs/bostonjs.com)**
+
+   > Website for boston.js meetup http://bostonjs.com/
