@@ -69,3 +69,7 @@
 * **[Meetup-API-Server] (https://github.com/harrythree/meetup-api-server)**
 
    > Meetup API with Node.js and Express.js
+
+* **[AWDG.org site] (https://github.com/AWDG/awdg)**
+
+   > The clean official home of the [awdg.org site](http://www.awdg.org/)
