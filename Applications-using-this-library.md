@@ -72,4 +72,4 @@
 
 * **[AWDG.org site] (https://github.com/AWDG/awdg)**
 
-   > The clean official home of the [awdg.org site](http://www.awdg.org/)
+   > The clean official home of the [awdg.org](http://www.awdg.org/) site
