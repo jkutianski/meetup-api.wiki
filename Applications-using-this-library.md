@@ -70,6 +70,6 @@
 
    > Meetup API with Node.js and Express.js
 
-* **[AWDG.org site] (https://github.com/AWDG/awdg)**
+* **[Atlanta Web Design Group Site] (https://github.com/AWDG/awdg)**
 
    > The clean official home of the [awdg.org](http://www.awdg.org/) site
