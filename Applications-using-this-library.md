@@ -65,3 +65,7 @@
 * **[Gitevents-Meetup] (https://github.com/gitevents/gitevents-meetup)**
 
    > A Meetup plugin for GitEvents
+
+* **[Meetup-API-Server] (https://github.com/harrythree/meetup-api-server)**
+
+   > Meetup API with Node.js and Express.js
