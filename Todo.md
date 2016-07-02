@@ -8,3 +8,4 @@
 7. <del>Add support for [https://stream.meetup.com/2/open_events](https://stream.meetup.com/2/open_events)</del>
 7. endpoints.json generetor based on [http://api.meetup.com/docs](http://api.meetup.com/docs)
 8. Add support for upload photos from fs.createReadStream() or from URL request stream.
+9. Add V3 endpoints
