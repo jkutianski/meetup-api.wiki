@@ -74,3 +74,5 @@ meetup.getEvents({'group_urlname' : config.meetup.groupname}, function(error,res
 
 ## [Todo](https://github.com/jkutianski/meetup-api/wiki/Todo)
 Todo items
+
+## [API implementation status](https://github.com/jkutianski/meetup-api/wiki/API-implementation-status)
