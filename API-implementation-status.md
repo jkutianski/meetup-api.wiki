@@ -1,0 +1,31 @@
+| Endpoint name | Version       | Status  |
+| ------------- |:-------------:| -------:|
+| abuse         | 3             | ✗       |
+| batch         | 3             | ✗       |
+| boards        | 3             | ✓       |
+| categories    | 2             | ✓       |
+| cities        | 2             | ✓       |
+| comments      | 3             | ✓       |
+| dashboard     | 2             | ✓       |
+| events        | 2             | ✓       |
+| events        | 3             | ✗       |
+| feeds         | 1             | ✓       |
+| geo           | 3             | ✓       |
+| groups        | 1             | ✓       |
+| members       | 2             | ✓       |
+| meta          | 3             | ✗       |
+| notifications | 3             | ✗       |
+| oembed        | 1             | ✓       |
+| notifications | 3             | ✗       |
+| photos        | 2             | ✓       |
+| photos        | 3             | ✗       |
+| pro           | 3             | ✗       |
+| profiles      | 2             | ✓       |
+| profiles      | 3             | ✗       |
+| rsvps         | 2             | ✓       |
+| rsvps         | 3             | ✗       |
+| streams       | 2             | ✓       |
+| topics        | 2             | ✓       |
+| topics        | 3             | ✗       |
+| venues        | 2             | ✓       |
+| venues        | 3             | ✗       |
