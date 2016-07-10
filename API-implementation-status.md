@@ -13,7 +13,7 @@
 | geo           | 3             | ✓       |
 | groups        | 1             | ✓       |
 | members       | 2             | ✓       |
-| meta          | 3             | ✗       |
+| meta          | 3             | ✓       |
 | notifications | 3             | ✗       |
 | oembed        | 1             | ✓       |
 | notifications | 3             | ✗       |
