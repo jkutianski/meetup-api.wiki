@@ -5,7 +5,7 @@
 | boards        | 3             | ✓       |
 | categories    | 2             | ✓       |
 | cities        | 2             | ✓       |
-| comments      | 3             | ✓       |
+| comments      | 3             | ✗       |
 | dashboard     | 2             | ✓       |
 | events        | 2             | ✓       |
 | events        | 3             | ✗       |
