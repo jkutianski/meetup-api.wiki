@@ -69,3 +69,7 @@
 * **[Meetup-API-Server] (https://github.com/harrythree/meetup-api-server)**
 
    > Meetup API with Node.js and Express.js
+
+* **[Meet Stream Net] (http://claudiocimarelli.github.io/MeetStreamNet/)**
+
+   > Info-Vis Project of Meetup streamed data
