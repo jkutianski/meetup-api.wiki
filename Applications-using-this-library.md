@@ -73,3 +73,7 @@
 * **[Meet-Map] (http://claudiocimarelli.github.io/MeetStreamNet/)**
 
    > Info-Vis Project of Meetup streamed data
+
+* **[Meetup-Event-Proxy] (https://github.com/pjnovas/meetup-event-proxy)**
+
+   > A Meetup Event API proxy to use on your client for "realtime" event info, like current assistants count
