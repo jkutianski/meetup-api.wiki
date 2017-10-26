@@ -1,1 +1,1 @@
-![Dependency map](http://svgshare.com/i/3bM.svg)
+![Dependency map](http://svgshare.com/i/3bM.svg)(http://svgshare.com/i/3bM.svg)
