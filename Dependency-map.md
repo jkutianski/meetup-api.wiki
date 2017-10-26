@@ -1,1 +1,1 @@
-![](svg)
+![Dependency map](https://github.com/jkutianski/meetup-api/wiki/)
