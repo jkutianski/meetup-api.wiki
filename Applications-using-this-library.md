@@ -73,3 +73,7 @@
 * **[Meet-Map] (http://claudiocimarelli.github.io/MeetStreamNet/)**
 
    > Info-Vis Project of Meetup streamed data
+
+* **[Meetup Token] (https://github.com/SydEthereum/meetup-token)**
+
+   > An Ethereum ERC20 compatible token generator for members of a meetup.com group.
